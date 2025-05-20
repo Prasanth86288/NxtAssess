@@ -1,0 +1,141 @@
+.results-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  font-family: 'Roboto';
+  min-height: 700px;
+}
+
+.card-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 50%;
+  box-shadow: 0px 4px 16px 0px #7b879429;
+  padding: 40px;
+}
+
+.congrats {
+  color: #334155;
+  font-size: 24px;
+  font-weight: 500;
+  margin: 7px;
+  text-align: center;
+}
+
+.time-taken {
+  color: #334155;
+  font-size: 17px;
+  font-weight: 500;
+  margin: 0px;
+  display: flex;
+  align-items: center;
+}
+
+.time-spann-ele {
+  color: #164687;
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0px;
+  margin-left: 10px;
+}
+
+.your-score {
+  color: #164687;
+  font-size: 22px;
+  font-weight: 500;
+  margin: 0px;
+  display: flex;
+  align-items: center;
+}
+
+.score-spann-ele {
+  color: #044682;
+  font-size: 45px;
+  font-weight: bold;
+  margin: 0px;
+  margin-left: 10px;
+}
+
+.reattempt-btn {
+  font-family: 'Roboto';
+  background-color: #164687;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-size: 15px;
+  padding: 13px;
+  padding-left: 30px;
+  padding-right: 30px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.results-img-sub {
+  width: 50%;
+  margin-bottom: 10px;
+}
+
+.results-img-time-up {
+  width: 70%;
+}
+
+.time-is-up {
+  color: #334155;
+  font-size: 35px;
+  font-weight: 700;
+  margin: 0px;
+  margin-top: 20px;
+}
+
+.text {
+  color: #64748b;
+  font-size: 17px;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .card-container {
+    width: 90%;
+  }
+
+  .congrats {
+    font-size: 20px;
+  }
+
+  .time-taken {
+    font-size: 14px;
+  }
+
+  .time-spann-ele {
+    font-size: 20px;
+  }
+
+  .your-score {
+    font-size: 19px;
+  }
+
+  .score-spann-ele {
+    font-size: 35px;
+  }
+
+  .results-img-sub {
+    width: 90%;
+    max-width: 350px;
+  }
+
+  .results-img-time-up {
+    width: 95%;
+    max-width: 350px;
+  }
+
+  .time-is-up {
+    font-size: 28px;
+  }
+
+  .text {
+    font-size: 15px;
+  }
+}

@@ -1,0 +1,80 @@
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Roboto';
+  height: 10vh;
+  background-color: #263868;
+  padding: 40px;
+  width: 100%;
+}
+
+.logout-btn {
+  color: #f1f5f9;
+  border: solid 2px;
+  background-color: #263868;
+  padding-left: 24px;
+  padding-right: 24px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.logo-image {
+  width: 98px;
+  height: 55px;
+  cursor: pointer;
+}
+
+.popup-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Roboto';
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0px 0px 15px 0px black;
+  width: 285px;
+}
+
+.popup-btn-container {
+  display: flex;
+  width: 100%;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.popup-text {
+  color: #263868;
+  font-size: 15px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.popup-btn {
+  border: none;
+  padding: 5px;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-radius: 3px;
+  font-family: 'Roboto';
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.cancel {
+  border: 1px solid #263868;
+  color: #263868;
+  background-color: white;
+}
+
+.confirm {
+  background-color: #263868;
+  color: white;
+  padding-top: 7px;
+  padding-bottom: 7px;
+  width: 65px;
+}

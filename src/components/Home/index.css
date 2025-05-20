@@ -1,0 +1,89 @@
+.home-container {
+  height: 90vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Roboto';
+  min-height: 700px;
+}
+
+.instructions-img-container {
+  width: 75%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.instructions-container {
+  width: 50%;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+}
+
+.assessment-img {
+  width: 40%;
+}
+
+.instructions-heading {
+  color: #164687;
+  font-size: 32px;
+  margin-bottom: 35px;
+}
+
+.ordered-list-container {
+  padding-left: 28px;
+}
+
+.ordered-list-container li {
+  color: #496387;
+  margin-bottom: 25px;
+  font-size: 24px;
+}
+
+.span-element {
+  font-weight: 500;
+}
+
+.start-ass-btn {
+  margin-top: 30px;
+  background-color: #164687;
+  color: white;
+  font-size: 18px;
+  border: none;
+  padding: 15px;
+  border-radius: 5px;
+  font-family: 'Roboto';
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .assessment-img {
+    width: 80%;
+    order: 1;
+    margin: 0px;
+    max-width: 350px;
+  }
+  .instructions-container {
+    width: 100%;
+    box-shadow: none;
+    order: 2;
+  }
+  .instructions-img-container {
+    width: 100%;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .instructions-heading {
+    font-size: 23px;
+    margin: 0px;
+  }
+  .ordered-list-container li {
+    margin-bottom: 10px;
+    font-size: 16px;
+  }
+  .start-ass-btn {
+    font-size: 16px;
+    padding: 10px;
+  }
+}
