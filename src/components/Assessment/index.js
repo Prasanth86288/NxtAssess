@@ -272,11 +272,8 @@ class Assessment extends Component {
   successView = () => (
     <QuestionsContext.Consumer>
       {value => {
-        const {
-          userInteractedDetails,
-          changingResultView,
-          toChangeTimeTaken,
-        } = value
+        const {userInteractedDetails, changingResultView, toChangeTimeTaken} =
+          value
         const {
           questionNumber,
           questionsArray,
@@ -302,6 +299,10 @@ class Assessment extends Component {
           toChangeTimeTaken(600 - timeLeft)
           history.replace('/results')
         }
+        const userInteractedQuesList = []
+        userInteractedDetails.forEach(i =>
+          userInteractedQuesList.push(i.questionId),
+        )
         return (
           <div className="assessment-container">
             <div className="left-container">
@@ -366,7 +367,7 @@ class Assessment extends Component {
                             className={`mini-btn ${
                               questionNumber === i.btnValue && 'clicked-qst-btn'
                             } ${
-                              questionsAnsweredList.includes(i.id) &&
+                              userInteractedQuesList.includes(i.id) &&
                               'selected-mini-btn'
                             }`}
                             type="button"

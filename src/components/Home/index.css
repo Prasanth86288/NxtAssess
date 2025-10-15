@@ -5,7 +5,7 @@
   justify-content: center;
   align-items: center;
   font-family: 'Roboto';
-  min-height: 700px;
+  min-height: 500px;
 }
 
 .instructions-img-container {
@@ -57,7 +57,7 @@
   cursor: pointer;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 800px) {
   .assessment-img {
     width: 80%;
     order: 1;
@@ -74,6 +74,21 @@
     flex-direction: column;
     justify-content: center;
   }
+  .instructions-heading {
+    font-size: 23px;
+    margin: 0px;
+  }
+  .ordered-list-container li {
+    margin-bottom: 10px;
+    font-size: 16px;
+  }
+  .start-ass-btn {
+    font-size: 16px;
+    padding: 10px;
+  }
+}
+
+@media (min-width: 801px) and (max-width: 1200px) {
   .instructions-heading {
     font-size: 23px;
     margin: 0px;

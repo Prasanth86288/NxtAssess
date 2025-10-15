@@ -74,7 +74,7 @@ class Login extends Component {
               <input
                 type="text"
                 id="username-inp"
-                placeholder="ENTER USERNAME"
+                placeholder="ENTER USERNAME (rahul)"
                 value={username}
                 onChange={this.onChangingUsername}
               />
@@ -86,7 +86,7 @@ class Login extends Component {
               <input
                 type={inpType}
                 id="password-inp"
-                placeholder=" ENTER PASSWORD"
+                placeholder=" ENTER PASSWORD (rahul@2021)"
                 value={password}
                 onChange={this.onChangingPassword}
               />
